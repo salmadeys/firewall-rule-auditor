@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Firewall Rule Auditor
 
 Aplikasi web lokal berbasis React dan TypeScript untuk mensimulasikan evaluasi aturan firewall serta mendeteksi konflik aturan seperti *shadowed* dan *duplicate*. Dibuat untuk pelajar jaringan dan pemeriksa kode yang ingin menguji logika firewall secara langsung.
@@ -32,3 +33,7 @@ Seret gambar tangkapan layar aplikasi ke editor `README.md` di GitHub saat mengu
 ## Pembuat
 - Nama: Salma Desya Gita
 - Kelas / Sekolah: XII TJKT 2 — SMKN 9 Surakarta
+=======
+# firewall-rule-auditor
+Simulator dan pendeteksi konflik aturan firewall berbasis React dan TypeScript.
+>>>>>>> bf71db7d2497267fe6a5089a8b349718c06e2286

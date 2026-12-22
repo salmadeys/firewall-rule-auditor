@@ -1,0 +1,29 @@
+[
+  {
+    "id": "R1",
+    "name": "Block Subnet Tamu",
+    "sourceIp": "10.10.20.5",
+    "destIp": "0.0.0.0/0",
+    "port": 443,
+    "protocol": "TCP",
+    "action": "DENY"
+  },
+  {
+    "id": "R2",
+    "name": "Allow HTTPS Tamu (Shadowed)",
+    "sourceIp": "10.10.20.5",
+    "destIp": "0.0.0.0/0",
+    "port": 443,
+    "protocol": "TCP",
+    "action": "ALLOW"
+  },
+  {
+    "id": "R3",
+    "name": "Allow SSH Admin",
+    "sourceIp": "192.168.1.10",
+    "destIp": "192.168.1.1",
+    "port": 22,
+    "protocol": "TCP",
+    "action": "ALLOW"
+  }
+]

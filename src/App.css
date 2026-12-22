@@ -1,0 +1,13 @@
+.container { max-width: 960px; margin: 2rem auto; padding: 0 1rem; font-family: system-ui, sans-serif; }
+.subtitle { color: #555; margin-top: -0.5rem; }
+.panel { border: 1px solid #ddd; border-radius: 8px; padding: 1rem; margin-top: 1rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 0.75rem; }
+label { display: flex; flex-direction: column; gap: 0.25rem; font-size: 0.9rem; }
+input, select { padding: 0.45rem; border: 1px solid #ccc; border-radius: 4px; }
+.verdict { margin-top: 1rem; padding: 0.75rem; border-radius: 6px; }
+.verdict.allow { background: #e6f7ed; color: #14532d; }
+.verdict.deny { background: #fdecec; color: #7f1d1d; }
+table { width: 100%; border-collapse: collapse; margin-top: 0.5rem; font-size: 0.9rem; }
+th, td { border-bottom: 1px solid #eee; padding: 0.5rem; text-align: left; }
+tr.matched { background: #fff8db; font-weight: 600; }
+button { margin-right: 0.25rem; cursor: pointer; }
